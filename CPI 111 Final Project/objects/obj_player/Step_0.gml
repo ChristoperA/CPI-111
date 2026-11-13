@@ -1,19 +1,21 @@
-walk_speed = 4;
-jump_speed = 10;
-gravity_strength = 0.5;
-max_fall_speed = 12;
-
-hsp = 0;
-vsp = 0;
-
-
-for step event:
-
 var move_right = keyboard_check(vk_right) || keyboard_check(ord("D"));
 var move_left = keyboard_check(vk_left) || keyboard_check(ord("A"));
 var move = move_right - move_left;
 
+if (move_right) {
+	facing_right = true
+	idle = false
+}
+else if (move_left) {
+	facing_right = false
+	idle = false
+}
+else {
+	idle = true
+}
+
 hsp = move * walk_speed;
+
 
 var grounded = place_meeting(x, y + 1, obj_solid);
 
@@ -29,6 +31,7 @@ if (hsp != 0 && place_meeting(x + hsp, y, obj_solid)) {
         x += sign(hsp);
     }
     hsp = 0;
+	idle = true
 }
 
 x += hsp;
