@@ -13,8 +13,8 @@
   ],
   "name":"Room1",
   "parent":{
-    "name":"CPI111 FInal Project",
-    "path":"CPI111 FInal Project.yyp",
+    "name":"Rooms",
+    "path":"folders/Rooms.yy",
   },
   "parentRoom":null,
   "physicsSettings":{
