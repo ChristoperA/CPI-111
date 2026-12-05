@@ -1,4 +1,4 @@
-walk_speed = 4;
+walk_speed = 6;
 jump_speed = 10;
 gravity_strength = 0.5;
 max_fall_speed = 12;

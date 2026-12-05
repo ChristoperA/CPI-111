@@ -11,7 +11,7 @@ if (death_timer >= 0) {
 
 if (mouse_check_button_pressed(mb_left) && !lasso_active) {
     var anchor = collision_point(mouse_x, mouse_y, OBJ_grabbable, false, true);
-
+	show_debug_message(anchor)
     if (anchor != noone) {
         lasso_target = anchor;
         lasso_active = true;
