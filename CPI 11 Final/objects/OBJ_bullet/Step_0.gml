@@ -7,7 +7,7 @@ repeat (steps) {
         instance_destroy();
         exit;
     }
-    var enemy = collision_point(x, y, OBJ_enemy, false, true);
+    var enemy = collision_point(x, y, OBJ_scorpion, false, true);
     if (enemy != noone) {
         enemy.hp = max(0, enemy.hp - damage);
         if (enemy.hp <= 0) with (enemy) instance_destroy();

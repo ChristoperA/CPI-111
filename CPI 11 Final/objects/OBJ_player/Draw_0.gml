@@ -17,6 +17,7 @@ if (lasso_active && instance_exists(lasso_target)) {
 }
 
 draw_self();
+draw_circle(x, y, lasso_range, true)
 if (hurt_timer > 0 && (floor(hurt_timer * 12) mod 2 == 0)) {
     draw_set_alpha(0.22);
     draw_set_color(c_white);

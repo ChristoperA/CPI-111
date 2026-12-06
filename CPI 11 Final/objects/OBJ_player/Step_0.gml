@@ -11,8 +11,7 @@ if (death_timer >= 0) {
 
 if (mouse_check_button_pressed(mb_left) && !lasso_active) {
     var anchor = collision_point(mouse_x, mouse_y, OBJ_grabbable, false, true);
-	show_debug_message(anchor)
-    if (anchor != noone) {
+    if (anchor != noone && point_distance(x, y, anchor.x, anchor.y) <= lasso_range) {
         lasso_target = anchor;
         lasso_active = true;
         hsp = 0;
@@ -82,7 +81,19 @@ if (lasso_active) {
     if (move != 0 && shoot_anim_timer <= 0) facing = sign(move);
 
     var grounded = place_meeting(x, y + 1, OBJ_solid);
-    if (grounded && keyboard_check_pressed(vk_space)) {
+	
+	if (grounded) {
+		last_grounded = 0
+		current_block = instance_position(x, y+1, OBJ_solid)
+		if (current_block != noone) {
+			last_safe_block = current_block
+		}
+	}
+	else {
+		last_grounded += 1	
+	}
+	
+    if (keyboard_check_pressed(vk_space) && (grounded || last_grounded <= coyote_jump_frames)) {
         vsp = -jump_speed;
     }
     vsp = min(vsp + gravity_strength, max_fall_speed);
@@ -100,8 +111,9 @@ if (lasso_active) {
     y += vsp;
 
     if (y > room_height + 60) {
-        x = spawn_x;
-        y = spawn_y;
+        x = last_safe_block.x + (last_safe_block.bbox_right - last_safe_block.bbox_left)/2;
+        y = last_safe_block.y;
+		take_damage(1)
         hsp = 0;
         vsp = 0;
     }

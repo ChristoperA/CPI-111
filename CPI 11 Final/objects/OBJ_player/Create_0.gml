@@ -1,11 +1,16 @@
 walk_speed = 6;
-jump_speed = 10;
+jump_speed = 13;
 gravity_strength = 0.5;
 max_fall_speed = 12;
 hsp = 0;
 vsp = 0;
 spawn_x = 140;
 spawn_y = 606;
+
+last_safe_block = noone;
+
+last_grounded = 0;
+coyote_jump_frames = 10;
 
 max_hp = 3;
 hp = max_hp;
@@ -29,6 +34,7 @@ facing = 1;
 shoot_anim_timer = 0;
 shoot_anim_length = 0.28;
 
+lasso_range = 320
 lasso_active = false;
 lasso_target = noone;
 lasso_pull_speed = 860;
