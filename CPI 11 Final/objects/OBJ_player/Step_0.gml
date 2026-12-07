@@ -72,21 +72,32 @@ if (lasso_active) {
             y += dy / distance * travel;
         }
     }
-} else {
+} 
+else {
 
     var right_down = keyboard_check(vk_right) || keyboard_check(ord("D"));
     var left_down = keyboard_check(vk_left) || keyboard_check(ord("A"));
+	var down_down = keyboard_check(vk_down) || keyboard_check(ord("S"));
     var move = right_down - left_down;
     hsp = move * walk_speed;
     if (move != 0 && shoot_anim_timer <= 0) facing = sign(move);
 
-    var grounded = place_meeting(x, y + 1, OBJ_solid);
-	
-	if (grounded) {
-		last_grounded = 0
-		current_block = instance_position(x, y+1, OBJ_solid)
-		if (current_block != noone) {
-			last_safe_block = current_block
+	if down_down {
+		dropping_through = true
+	}
+
+    var grounded = instance_place(x, y + 1, OBJ_solid);
+	if (grounded != noone) {
+		if (grounded.object_index == OBJ_oneway && down_down) {
+			last_grounded += 1	
+			grounded = noone
+		}
+		else {
+			last_grounded = 0
+			current_block = instance_position(x, y+1, OBJ_solid)
+			if (current_block != noone) {
+				last_safe_block = current_block
+			}
 		}
 	}
 	else {
@@ -105,11 +116,24 @@ if (lasso_active) {
     x += hsp;
 
     if (vsp != 0 && place_meeting(x, y + vsp, OBJ_solid)) {
-        while (!place_meeting(x, y + sign(vsp), OBJ_solid)) y += sign(vsp);
-        vsp = 0;
-    }
+		var vertical_block = instance_place(x, y + vsp, OBJ_solid);
+		if (vertical_block.object_index == OBJ_oneway) {
+	        if (vsp > 0 && !dropping_through) {
+	            while (!place_meeting(x, y + 1, OBJ_oneway) && place_meeting(x, y + sign(vsp), OBJ_solid)) {
+	                y += sign(vsp);
+	            }
+	            vsp = 0;
+			}
+	    } 
+		else {
+	        while (!place_meeting(x, y + sign(vsp), OBJ_solid)) y += sign(vsp);
+	        vsp = 0;
+			}
+	    }
     y += vsp;
-
+	if (!place_meeting(x, y, OBJ_oneway)) {
+	    dropping_through = false;
+	}
     if (y > room_height + 60) {
         x = last_safe_block.x + (last_safe_block.bbox_right - last_safe_block.bbox_left)/2;
         y = last_safe_block.y;

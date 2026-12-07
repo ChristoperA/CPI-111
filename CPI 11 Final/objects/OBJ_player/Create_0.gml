@@ -53,3 +53,5 @@ take_damage = function(_amount) {
     }
 };
 window_set_cursor(cr_none);
+
+dropping_through = false;
