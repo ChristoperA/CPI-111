@@ -104,7 +104,7 @@ else {
 		last_grounded += 1	
 	}
 	
-    if (keyboard_check_pressed(vk_space) && (grounded || last_grounded <= coyote_jump_frames)) {
+    if (keyboard_check_pressed(vk_space) && (grounded || last_grounded <= coyote_jump_frames) && (vsp == 0)) {
         vsp = -jump_speed;
     }
 
@@ -115,17 +115,31 @@ else {
     }
     x += hsp;
 
+	on_ground = place_meeting(x, y + 1, OBJ_ground);
 	vsp = min(vsp + gravity_strength, max_fall_speed);
+
+	if (on_ground && vsp > 0) {
+	    vsp = 0;
+	}
     if (vsp != 0 && place_meeting(x, y + vsp, OBJ_solid)) {
 		var vertical_block = instance_place(x, y + vsp, OBJ_solid);
 		if (vertical_block.object_index == OBJ_oneway) {
-	        if (vsp > 0 && !dropping_through) {
-				if y< vertical_block.y {
+			show_debug_message("A")
+	        if (vsp > 0 && !dropping_through && y <= vertical_block.bbox_top + 1) {
+				show_debug_message("sr")
+				if y < vertical_block.y {
+					show_debug_message("s")
 		            while (!place_meeting(x, y + 1, OBJ_oneway) && place_meeting(x, y + sign(vsp), OBJ_solid)) {
 		                y += sign(vsp);
 		            }
 					vsp = 0;
 				}
+			}
+			else if place_meeting(x, y + vsp, OBJ_ground){
+				while (!place_meeting(x, y + sign(vsp), OBJ_solid)) {
+		                y += sign(vsp);
+		            }
+					vsp = 0;
 			}
 	    } 
 		else {
@@ -167,3 +181,4 @@ if (shoot_anim_timer > 0 || lasso_active || abs(hsp) > 0) {
     image_speed = 0;
     image_index = 0;
 }
+show_debug_message(" ")
