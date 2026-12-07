@@ -42,6 +42,7 @@ if (player != noone)
 	if (hovering && can_dive) {
 		diving = true
 		can_dive = false
+		audio_play_sound(snd_bird_dive, 10, false)
 	}
 	else if (y >= player.y - (player.bbox_bottom - player.bbox_top)/2 && diving) {
 		diving = false

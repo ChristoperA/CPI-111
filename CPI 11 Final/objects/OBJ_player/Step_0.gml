@@ -125,11 +125,8 @@ else {
     if (vsp != 0 && place_meeting(x, y + vsp, OBJ_solid)) {
 		var vertical_block = instance_place(x, y + vsp, OBJ_solid);
 		if (vertical_block.object_index == OBJ_oneway) {
-			show_debug_message("A")
 	        if (vsp > 0 && !dropping_through && y <= vertical_block.bbox_top + 1) {
-				show_debug_message("sr")
 				if y < vertical_block.y {
-					show_debug_message("s")
 		            while (!place_meeting(x, y + 1, OBJ_oneway) && place_meeting(x, y + sign(vsp), OBJ_solid)) {
 		                y += sign(vsp);
 		            }
@@ -185,4 +182,3 @@ if (shoot_anim_timer > 0 || lasso_active || abs(hsp) > 0) {
     image_speed = 0;
     image_index = 0;
 }
-show_debug_message(" ")
