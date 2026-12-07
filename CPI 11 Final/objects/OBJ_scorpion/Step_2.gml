@@ -1,8 +1,5 @@
 image_xscale = (moving_right ? 1 : -1) * scorpion_scale;
 if (attacking_now) {
-	show_debug_message("SS")
-	show_debug_message(sprite_index)
-	show_debug_message(image_index)
 
     if (!attack_hit_done && image_index >= 1) {
         var hit_player = collision_rectangle(x - 55, y - 48, x + 55, y + 32, OBJ_player, false, true);

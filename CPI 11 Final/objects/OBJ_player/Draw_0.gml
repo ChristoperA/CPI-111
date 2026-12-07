@@ -16,14 +16,12 @@ if (lasso_active && instance_exists(lasso_target)) {
     }
 }
 
-draw_self();
-draw_circle(x, y, lasso_range, true)
+draw_circle(x, y, lasso_range, true);
 if (hurt_timer > 0 && (floor(hurt_timer * 12) mod 2 == 0)) {
-    draw_set_alpha(0.22);
-    draw_set_color(c_white);
-    draw_circle(x, y - 25, 30, false);
-    draw_set_alpha(1);
+    shader_set(SHA_flash);
 }
+draw_self();
+shader_reset();
 
 if (grade_popup_timer > 0 && grade_popup > 0) {
     var popup_sprite = (grade_popup == 2) ? SPR_grade_perfect : SPR_grade_good;

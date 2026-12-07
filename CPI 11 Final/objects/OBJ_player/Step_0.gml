@@ -124,8 +124,11 @@ if (shoot_anim_timer > 0) shoot_anim_timer = max(0, shoot_anim_timer - dt);
 var desired_sprite;
 if (shoot_anim_timer > 0) {
     desired_sprite = (facing < 0) ? SPR_cowboy_shoot_left : SPR_cowboy_shoot_right;
-} else {
+} else if (abs(hsp) > 0) {
     desired_sprite = (facing < 0) ? SPR_cowboy_walk_left : SPR_cowboy_walk_right;
+}
+else {
+	desired_sprite = (facing < 0) ? SPR_cowboy_idle_left : SPR_cowboy_idle_right;	
 }
 if (sprite_index != desired_sprite) {
     sprite_index = desired_sprite;
