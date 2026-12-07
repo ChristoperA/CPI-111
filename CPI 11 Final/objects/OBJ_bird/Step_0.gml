@@ -42,9 +42,8 @@ if (player != noone)
 	if (hovering && can_dive) {
 		diving = true
 		can_dive = false
-		dive_xspeed = abs(x - player.x)/((player.y - y)/dive_yspeed)
 	}
-	else if (y >= player.y && diving) {
+	else if (y >= player.y - (player.bbox_bottom - player.bbox_top)/2 && diving) {
 		diving = false
 		diving_return = true
 	}

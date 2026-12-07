@@ -104,8 +104,9 @@ else {
 		last_grounded += 1	
 	}
 	
-    if (keyboard_check_pressed(vk_space) && (grounded || last_grounded <= coyote_jump_frames) && (vsp == 0)) {
+    if (keyboard_check_pressed(vk_space) && (grounded || last_grounded <= coyote_jump_frames) && (times_jumped < 1)) {
         vsp = -jump_speed;
+		times_jumped = 1
     }
 
 
@@ -147,6 +148,9 @@ else {
 	        vsp = 0;
 			}
 	    }
+	if (vsp == 0 && !instance_place(x, y, OBJ_oneway)){
+		times_jumped = 0
+	}
     y += vsp;
 	if (!place_meeting(x, y, OBJ_oneway)) {
 	    dropping_through = false;

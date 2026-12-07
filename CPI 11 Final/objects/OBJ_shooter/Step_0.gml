@@ -53,10 +53,17 @@ y += vsp;
 
 if (can_shoot_move && can_shoot_cd && player!= noone) {
 	can_shoot_cd = false
-	sprite_index = SPR_shooter_shoot
+	shooting = true
 	alarm[0] = game_get_speed(gamespeed_fps) * shot_cooldown
 	alarm[1] = game_get_speed(gamespeed_fps) * shot_animation_time
 }
-else if (player == noone) {
+
+if (player == noone || !can_shoot_move) {
 	sprite_index = SPR_shooter_run
+}
+else if (shooting) {
+	sprite_index = SPR_shooter_shoot
+}
+else {
+	sprite_index = SPR_shooter_idle
 }

@@ -7,6 +7,8 @@ vsp = 0;
 spawn_x = 140;
 spawn_y = 606;
 
+times_jumped = 0
+
 last_safe_block = noone;
 
 last_grounded = 0;
