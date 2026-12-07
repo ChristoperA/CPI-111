@@ -47,7 +47,7 @@ take_damage = function(_amount) {
 	audio_play_sound(snd_damage, 10, false)
     if (hp <= 0) {
         death_timer = 1.0;
-		sprite_index = (facing < 0) ? SPR_cowboy_idle_left : SPR_cowboy_idle_right;	
+		sprite_index = (facing < 0) ? SPR_cowboy_idle_right : SPR_cowboy_idle_left_1;	
         lasso_active = false;
         lasso_target = noone;
     }

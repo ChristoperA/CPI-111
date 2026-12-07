@@ -31,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"SPR_oneway",
-    "path":"sprites/SPR_oneway/SPR_oneway.yy",
+    "name":"Sprite51",
+    "path":"sprites/Sprite51/Sprite51.yy",
   },
   "spriteMaskId":null,
   "visible":true,

@@ -86,5 +86,5 @@ if (player != noone) {
 	}
 }
 else {
-	sprite_index = SPR_bird_idle
+	sprite_index = SPR_bird_fly_idle
 }

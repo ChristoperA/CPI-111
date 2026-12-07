@@ -1,7 +1,11 @@
 {
   "$GMObject":"",
   "%Name":"OBJ_shooter",
-  "eventList":[],
+  "eventList":[
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":2,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+  ],
   "managed":true,
   "name":"OBJ_shooter",
   "overriddenProperties":[],
@@ -9,7 +13,10 @@
     "name":"Enemys",
     "path":"folders/Objects/Enemys.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"OBJ_enemy",
+    "path":"objects/OBJ_enemy/OBJ_enemy.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,
@@ -28,8 +35,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"SPR_enemy",
-    "path":"sprites/SPR_enemy/SPR_enemy.yy",
+    "name":"SPR_shooter_run",
+    "path":"sprites/SPR_shooter_run/SPR_shooter_run.yy",
   },
   "spriteMaskId":null,
   "visible":true,

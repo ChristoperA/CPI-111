@@ -29,8 +29,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"Enemy",
-    "path":"folders/Sprites/Enemy.yy",
+    "name":"group1",
+    "path":"folders/Sprites/group1.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

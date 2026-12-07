@@ -107,22 +107,25 @@ else {
     if (keyboard_check_pressed(vk_space) && (grounded || last_grounded <= coyote_jump_frames)) {
         vsp = -jump_speed;
     }
-    vsp = min(vsp + gravity_strength, max_fall_speed);
 
-    if (hsp != 0 && place_meeting(x + hsp, y, OBJ_solid)) {
-        while (!place_meeting(x + sign(hsp), y, OBJ_solid)) x += sign(hsp);
+
+    if (hsp != 0 && place_meeting(x + hsp, y, OBJ_ground)) {
+        while (!place_meeting(x + sign(hsp), y, OBJ_ground)) x += sign(hsp);
         hsp = 0;
     }
     x += hsp;
 
+	vsp = min(vsp + gravity_strength, max_fall_speed);
     if (vsp != 0 && place_meeting(x, y + vsp, OBJ_solid)) {
 		var vertical_block = instance_place(x, y + vsp, OBJ_solid);
 		if (vertical_block.object_index == OBJ_oneway) {
 	        if (vsp > 0 && !dropping_through) {
-	            while (!place_meeting(x, y + 1, OBJ_oneway) && place_meeting(x, y + sign(vsp), OBJ_solid)) {
-	                y += sign(vsp);
-	            }
-	            vsp = 0;
+				if y< vertical_block.y {
+		            while (!place_meeting(x, y + 1, OBJ_oneway) && place_meeting(x, y + sign(vsp), OBJ_solid)) {
+		                y += sign(vsp);
+		            }
+					vsp = 0;
+				}
 			}
 	    } 
 		else {
@@ -152,7 +155,7 @@ if (shoot_anim_timer > 0) {
     desired_sprite = (facing < 0) ? SPR_cowboy_walk_left : SPR_cowboy_walk_right;
 }
 else {
-	desired_sprite = (facing < 0) ? SPR_cowboy_idle_left : SPR_cowboy_idle_right;	
+	desired_sprite = (facing < 0) ? SPR_cowboy_idle_right : SPR_cowboy_idle_left_1;	
 }
 if (sprite_index != desired_sprite) {
     sprite_index = desired_sprite;
