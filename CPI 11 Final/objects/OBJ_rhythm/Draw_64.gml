@@ -9,16 +9,15 @@ var target_y = board_y;
 draw_sprite(SPR_rhythmbar, 0, board_x, board_y);
 draw_sprite(SPR_clicknow, 0, target_x, target_y);
 
-var t = get_song_time();
-var first = max(0, ceil((t - 0.42 - beat_offset) / beat_length));
-var last = max(first, floor((t + lead_time - beat_offset) / beat_length));
-
-for (var index = first; index <= last && index < first + 16; index++) {
-    var note_time = beat_offset + index * beat_length;
+var t = sync_chart();
+var first = lower_bound(t - 0.42);
+var last = lower_bound(t + lead_time);
+for (var index = first; index < last; index++) {
+    var note_time = chart_times[index] + beat_offset;
     var heart_x = target_x + (note_time - t) * pixels_per_second;
-    var hit = (index == last_hit_beat);
+    var hit = chart_grades[index] > 0;
     var sprite = hit ? SPR_beathit : SPR_beat;
     var scale = hit ? 0.85 : 0.72;
-    var tint = (hit && last_hit_grade == 1) ? make_color_rgb(255, 214, 125) : c_white;
+    var tint = (hit && chart_grades[index] == 1) ? make_color_rgb(255, 214, 125) : c_white;
     draw_sprite_ext(sprite, 0, heart_x, target_y, scale, scale, 0, tint, 1);
 }
