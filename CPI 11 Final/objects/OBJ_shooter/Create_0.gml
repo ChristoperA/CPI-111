@@ -14,3 +14,4 @@ shot_cooldown = 2
 can_shoot_cd = true
 can_shoot_move = true
 detection_range = 400
+shot_animation_time = .1

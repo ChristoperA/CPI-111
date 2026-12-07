@@ -132,6 +132,7 @@
     {"id":{"name":"SPR_rhythmbar","path":"sprites/SPR_rhythmbar/SPR_rhythmbar.yy",},},
     {"id":{"name":"SPR_scorpion_collision","path":"sprites/SPR_scorpion_collision/SPR_scorpion_collision.yy",},},
     {"id":{"name":"SPR_scorpion_walk","path":"sprites/SPR_scorpion_walk/SPR_scorpion_walk.yy",},},
+    {"id":{"name":"SPR_shooter_idle","path":"sprites/SPR_shooter_idle/SPR_shooter_idle.yy",},},
     {"id":{"name":"SPR_shooter_run","path":"sprites/SPR_shooter_run/SPR_shooter_run.yy",},},
     {"id":{"name":"SPR_shooter_shoot","path":"sprites/SPR_shooter_shoot/SPR_shooter_shoot.yy",},},
     {"id":{"name":"SPR_solid","path":"sprites/SPR_solid/SPR_solid.yy",},},
@@ -143,9 +144,9 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
-    {"roomId":{"name":"Room_Enemy_Test","path":"rooms/Room_Enemy_Test/Room_Enemy_Test.yy",},},
     {"roomId":{"name":"Level_2","path":"rooms/Level_2/Level_2.yy",},},
     {"roomId":{"name":"Level_1","path":"rooms/Level_1/Level_1.yy",},},
+    {"roomId":{"name":"Room_Enemy_Test","path":"rooms/Room_Enemy_Test/Room_Enemy_Test.yy",},},
     {"roomId":{"name":"DemoRoom","path":"rooms/DemoRoom/DemoRoom.yy",},},
   ],
   "templateType":"game",
