@@ -1,1 +1,1 @@
-room_goto(room_selected)
+room_goto(room_go)

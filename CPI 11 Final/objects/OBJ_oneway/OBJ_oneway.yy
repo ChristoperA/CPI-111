@@ -31,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"SPR_oneway",
-    "path":"sprites/SPR_oneway/SPR_oneway.yy",
+    "name":"Player_Platform",
+    "path":"sprites/Player_Platform/Player_Platform.yy",
   },
   "spriteMaskId":null,
   "visible":true,

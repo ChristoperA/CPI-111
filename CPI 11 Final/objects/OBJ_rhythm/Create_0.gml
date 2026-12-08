@@ -245,5 +245,5 @@ var track = 0;
 var room_key = string_lower(room_get_name(room));
 if (room_key == "room2" || room_key == "level_1") track = 0;
 if (room_key == "room2" || room_key == "level_2") track = 1;
-if (room_key == "room_boss" || room_key == "level_3" || room_key == "boss") track = 2;
+if (room_key == "bossfight" || room_key == "level_3" || room_key == "boss") track = 2;
 select_track(track);

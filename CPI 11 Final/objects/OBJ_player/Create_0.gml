@@ -36,7 +36,7 @@ facing = 1;
 shoot_anim_timer = 0;
 shoot_anim_length = 0.28;
 
-lasso_range = 320
+lasso_range = 360
 lasso_active = false;
 lasso_target = noone;
 lasso_pull_speed = 860;
