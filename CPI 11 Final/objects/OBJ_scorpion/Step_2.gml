@@ -1,6 +1,5 @@
 image_xscale = (moving_right ? 1 : -1) * scorpion_scale;
 if (attacking_now) {
-
     if (!attack_hit_done && image_index >= 1) {
         var hit_player = collision_rectangle(x - 55, y - 48, x + 55, y + 32, OBJ_player, false, true);
         if (hit_player != noone && hit_player.hp > 0) {
@@ -21,6 +20,7 @@ else {
         can_attack = false;
         attack_hit_done = false;
         sprite_index = SPR_cpi_scorpion_attack;
+		audio_play_sound(snd_scorpion_attack, 10, false)
         image_index = 0;
         alarm[0] = max(1, round(game_get_speed(gamespeed_fps) * attack_animation_length));
     }

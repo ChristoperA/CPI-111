@@ -15,8 +15,9 @@ if (lasso_active && instance_exists(lasso_target)) {
         draw_sprite_ext(SPR_lasso_rope, 0, sx, sy, segment_length / tile_size, 1, angle, c_white, 1);
     }
 }
-
-
+if (show_lasso_range) {
+	draw_circle(x,y, lasso_range, true)
+}
 if (hurt_timer > 0 && (floor(hurt_timer * 12) mod 2 == 0)) {
     shader_set(Shader1);
 }
