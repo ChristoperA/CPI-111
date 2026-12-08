@@ -52,8 +52,14 @@ take_damage = function(_amount) {
 		sprite_index = (facing < 0) ? SPR_cowboy_idle_right : SPR_cowboy_idle_left_1;	
         lasso_active = false;
         lasso_target = noone;
+		audio_stop_sound(snd_level1)
+		audio_stop_sound(snd_level2)
+		audio_stop_sound(snd_boss)
+		audio_play_sound(snd_die, 10, false)
     }
 };
 window_set_cursor(cr_none);
 
 dropping_through = false;
+
+show_lasso_range = false

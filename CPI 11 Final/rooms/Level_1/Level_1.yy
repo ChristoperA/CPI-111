@@ -70,6 +70,7 @@
     {"name":"inst_2FF444A9","path":"rooms/Level_1/Level_1.yy",},
     {"name":"inst_167280A","path":"rooms/Level_1/Level_1.yy",},
     {"name":"inst_3D00CD33","path":"rooms/Level_1/Level_1.yy",},
+    {"name":"inst_38D3D8D","path":"rooms/Level_1/Level_1.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -89,7 +90,7 @@
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":633.0,"y":448.0,},
         {"$GMRInstance":"v4","%Name":"inst_E15BA3A","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_E15BA3A","objectId":{"name":"OBJ_popup","path":"objects/OBJ_popup/OBJ_popup.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"OBJ_popup","path":"objects/OBJ_popup/OBJ_popup.yy",},"propertyId":{"name":"text_guide","path":"objects/OBJ_popup/OBJ_popup.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Click On A Rock To Grapple",},
-          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1120.0,"y":320.0,},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1112.0,"y":320.0,},
         {"$GMRInstance":"v4","%Name":"inst_2FF444A9","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_2FF444A9","objectId":{"name":"OBJ_popup","path":"objects/OBJ_popup/OBJ_popup.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"OBJ_popup","path":"objects/OBJ_popup/OBJ_popup.yy",},"propertyId":{"name":"text_guide","path":"objects/OBJ_popup/OBJ_popup.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Shoot Enemies To The Beat For Extra Damage",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":2361.0,"y":448.0,},
@@ -97,6 +98,9 @@
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"OBJ_popup","path":"objects/OBJ_popup/OBJ_popup.yy",},"propertyId":{"name":"text_guide","path":"objects/OBJ_popup/OBJ_popup.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Beers Heal For 1 HP (If you have less than 3 HP)",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":3680.0,"y":416.0,},
         {"$GMRInstance":"v4","%Name":"inst_3D00CD33","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_3D00CD33","objectId":{"name":"OBJ_bird","path":"objects/OBJ_bird/OBJ_bird.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":3776.0,"y":128.0,},
+        {"$GMRInstance":"v4","%Name":"inst_38D3D8D","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_38D3D8D","objectId":{"name":"OBJ_popup","path":"objects/OBJ_popup/OBJ_popup.yy",},"properties":[
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"OBJ_popup","path":"objects/OBJ_popup/OBJ_popup.yy",},"propertyId":{"name":"text_guide","path":"objects/OBJ_popup/OBJ_popup.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":" Press Tab To Show Lasso Range if You Are Struggling ",},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1689.0,"y":256.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRInstanceLayer":"","%Name":"Props","depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_7F21B42A","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_7F21B42A","objectId":{"name":"OBJ_campfire","path":"objects/OBJ_campfire/OBJ_campfire.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":7360.0,"y":586.0,},
