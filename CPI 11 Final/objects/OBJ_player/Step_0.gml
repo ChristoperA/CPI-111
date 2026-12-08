@@ -5,6 +5,12 @@ grade_popup_timer = max(0, grade_popup_timer - dt);
 
 if (death_timer >= 0) {
     death_timer -= dt;
+	audio_stop_sound(snd_level1)
+	audio_stop_sound(snd_level2)
+	audio_stop_sound(snd_boss)
+	audio_stop_sound(snd_scorpion_attack)
+	audio_stop_sound(snd_shooter_shoot)
+	audio_stop_sound(snd_bird_dive)
     if (death_timer <= 0) room_restart();
     exit;
 }

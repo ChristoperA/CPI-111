@@ -14,13 +14,13 @@
   "exportDir":"",
   "name":"snd_shooter_shoot",
   "parent":{
-    "name":"Music",
-    "path":"folders/Sounds/Music.yy",
+    "name":"Sounds",
+    "path":"folders/Sounds.yy",
   },
   "preload":false,
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
   "soundFile":"snd_shooter_shoot.ogg",
-  "volume":1.0,
+  "volume":0.27,
 }

@@ -126,6 +126,7 @@
     {"id":{"name":"snd_bird_dive","path":"sounds/snd_bird_dive/snd_bird_dive.yy",},},
     {"id":{"name":"snd_boss","path":"sounds/snd_boss/snd_boss.yy",},},
     {"id":{"name":"snd_damage","path":"sounds/snd_damage/snd_damage.yy",},},
+    {"id":{"name":"snd_die","path":"sounds/snd_die/snd_die.yy",},},
     {"id":{"name":"snd_level1","path":"sounds/snd_level1/snd_level1.yy",},},
     {"id":{"name":"snd_level2","path":"sounds/snd_level2/snd_level2.yy",},},
     {"id":{"name":"snd_scorpion_attack","path":"sounds/snd_scorpion_attack/snd_scorpion_attack.yy",},},
