@@ -8,8 +8,8 @@
   "name":"OBJ_end",
   "overriddenProperties":[],
   "parent":{
-    "name":"Level",
-    "path":"folders/Objects/Level.yy",
+    "name":"Boss",
+    "path":"folders/Boss Stuff/Boss.yy",
   },
   "parentObjectId":null,
   "persistent":false,
@@ -26,14 +26,14 @@
   "physicsShapePoints":[],
   "physicsStartAwake":true,
   "properties":[
-    {"$GMObjectProperty":"v2","%Name":"room_selected","filters":[],"listItems":[],"multiselect":false,"name":"room_selected","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"DemoRoom","varType":4,},
+    {"$GMObjectProperty":"v2","%Name":"room_go","filters":[],"listItems":[],"multiselect":false,"name":"room_go","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"0.0","varType":4,},
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_end",
-    "path":"sprites/spr_end/spr_end.yy",
+    "name":"spr_end1",
+    "path":"sprites/spr_end1/spr_end1.yy",
   },
   "spriteMaskId":null,
   "visible":true,
