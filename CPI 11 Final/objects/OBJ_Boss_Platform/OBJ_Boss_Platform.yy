@@ -31,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"Boss_Platform",
-    "path":"sprites/Boss_Platform/Boss_Platform.yy",
+    "name":"Sprite90",
+    "path":"sprites/Sprite90/Sprite90.yy",
   },
   "spriteMaskId":null,
   "visible":true,

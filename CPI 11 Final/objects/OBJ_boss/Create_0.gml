@@ -12,7 +12,7 @@ move_wrap(true,false,sprite_width)
 fly_speed = -41.5
 
 
-max_hp = 800;
+max_hp = 1;
 hp = max_hp;
 action=0
 

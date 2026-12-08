@@ -33,8 +33,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"SPR_kegbreak1",
-    "path":"sprites/SPR_kegbreak1/SPR_kegbreak1.yy",
+    "name":"SPR_kegbreak",
+    "path":"sprites/SPR_kegbreak/SPR_kegbreak.yy",
   },
   "spriteMaskId":null,
   "visible":true,

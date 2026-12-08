@@ -34,8 +34,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"SPR_fire1",
-    "path":"sprites/SPR_fire1/SPR_fire1.yy",
+    "name":"SPR_fire",
+    "path":"sprites/SPR_fire/SPR_fire.yy",
   },
   "spriteMaskId":null,
   "visible":true,

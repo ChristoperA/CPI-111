@@ -36,8 +36,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"SPR_explode1",
-    "path":"sprites/SPR_explode1/SPR_explode1.yy",
+    "name":"SPR_explode",
+    "path":"sprites/SPR_explode/SPR_explode.yy",
   },
   "spriteMaskId":null,
   "visible":true,
