@@ -1,5 +1,3 @@
-
-
 if action > 12 {
 		dropping_through = true
 	}

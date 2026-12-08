@@ -9,18 +9,12 @@ if (8<action<12){
 	vsp=-15
 	alarm[2]=game_get_speed(gamespeed_fps) * 1
 }
-if (OBJ_game_controller.BossPhase == 1)
-{
-	var die_roll = random_range(1,12)
-}
 
-else if (OBJ_game_controller.BossPhase == 2)
-{
-	var die_roll = random_range(1,12)
-	//raise number to add two new attacks
-}
+var die_roll = random_range(1,12)
 
-die_roll=11
+
+
+
 if(die_roll < 4)		//Bullet. In phase 2, it becomes a hail of bullets.
 {
 	if(OBJ_game_controller.BossPhase==2)

@@ -9,17 +9,19 @@ last_grounded = 0;
 
 dropping_through = false;
 move_wrap(true,false,sprite_width)
-fly_speed = 41.5
+fly_speed = -41.5
 
 
 max_hp = 800;
 hp = max_hp;
 action=0
 
-
+currentHP=hp
 layer_depth(layer,-1)
+image_xscale=-image_xscale
 
 alarm[0] = game_get_speed(gamespeed_fps) * 2
+alarm[3] = game_get_speed(gamespeed_fps) * 0.1
 
 var bullet_hail = function() {
     

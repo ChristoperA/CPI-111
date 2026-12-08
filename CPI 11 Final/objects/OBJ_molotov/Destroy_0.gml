@@ -1,0 +1,1 @@
+audio_play_sound(Moletov,1,0)

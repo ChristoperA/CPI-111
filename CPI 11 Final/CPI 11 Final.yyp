@@ -121,8 +121,6 @@
     {"id":{"name":"Level_Title","path":"rooms/Level_Title/Level_Title.yy",},},
     {"id":{"name":"Room_Enemy_Test","path":"rooms/Room_Enemy_Test/Room_Enemy_Test.yy",},},
     {"id":{"name":"Shader1","path":"shaders/Shader1/Shader1.yy",},},
-    {"id":{"name":"Boss_Gun","path":"sounds/Boss_Gun/Boss_Gun.yy",},},
-    {"id":{"name":"Boss_Reload","path":"sounds/Boss_Reload/Boss_Reload.yy",},},
     {"id":{"name":"snd_bird_dive","path":"sounds/snd_bird_dive/snd_bird_dive.yy",},},
     {"id":{"name":"snd_boss","path":"sounds/snd_boss/snd_boss.yy",},},
     {"id":{"name":"snd_damage","path":"sounds/snd_damage/snd_damage.yy",},},
