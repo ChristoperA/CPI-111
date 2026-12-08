@@ -57,6 +57,7 @@
   },
   "name":"CPI 11 Final",
   "resources":[
+    {"id":{"name":"fn_Popup","path":"fonts/fn_Popup/fn_Popup.yy",},},
     {"id":{"name":"OBJ_beat","path":"objects/OBJ_beat/OBJ_beat.yy",},},
     {"id":{"name":"OBJ_beer","path":"objects/OBJ_beer/OBJ_beer.yy",},},
     {"id":{"name":"OBJ_bg_control","path":"objects/OBJ_bg_control/OBJ_bg_control.yy",},},
@@ -76,6 +77,7 @@
     {"id":{"name":"OBJ_oneway","path":"objects/OBJ_oneway/OBJ_oneway.yy",},},
     {"id":{"name":"OBJ_placeholder","path":"objects/OBJ_placeholder/OBJ_placeholder.yy",},},
     {"id":{"name":"OBJ_player","path":"objects/OBJ_player/OBJ_player.yy",},},
+    {"id":{"name":"OBJ_popup","path":"objects/OBJ_popup/OBJ_popup.yy",},},
     {"id":{"name":"OBJ_powerup_display","path":"objects/OBJ_powerup_display/OBJ_powerup_display.yy",},},
     {"id":{"name":"OBJ_rhythm","path":"objects/OBJ_rhythm/OBJ_rhythm.yy",},},
     {"id":{"name":"OBJ_rhythmback","path":"objects/OBJ_rhythmback/OBJ_rhythmback.yy",},},
@@ -172,8 +174,8 @@
     {"roomId":{"name":"Level_Title","path":"rooms/Level_Title/Level_Title.yy",},},
     {"roomId":{"name":"Level_1","path":"rooms/Level_1/Level_1.yy",},},
     {"roomId":{"name":"Level_2","path":"rooms/Level_2/Level_2.yy",},},
-    {"roomId":{"name":"Room_Enemy_Test","path":"rooms/Room_Enemy_Test/Room_Enemy_Test.yy",},},
     {"roomId":{"name":"DemoRoom","path":"rooms/DemoRoom/DemoRoom.yy",},},
+    {"roomId":{"name":"Room_Enemy_Test","path":"rooms/Room_Enemy_Test/Room_Enemy_Test.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
