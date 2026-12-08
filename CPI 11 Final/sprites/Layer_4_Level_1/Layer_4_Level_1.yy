@@ -2,7 +2,7 @@
   "$GMSprite":"v2",
   "%Name":"Layer_4_Level_1",
   "bboxMode":0,
-  "bbox_bottom":728,
+  "bbox_bottom":767,
   "bbox_left":0,
   "bbox_right":1499,
   "bbox_top":354,

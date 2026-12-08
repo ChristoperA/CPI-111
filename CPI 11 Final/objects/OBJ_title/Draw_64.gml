@@ -1,12 +1,12 @@
 
+draw_set_color(c_white);
+
 // Title
 draw_set_halign(fa_center);
 draw_set_valign(fa_middle);
-draw_set_color(c_white);
-draw_set_font(-1);
-
-draw_text(640, 170, "MY VIDEO GAME");
-
+draw_set_font(fn_Popup_large)
+draw_text(640, 170, "Harmony High-Jinx");
+draw_set_font(fn_Popup)
 // Main menu buttons
 if (!settings_open)
 {

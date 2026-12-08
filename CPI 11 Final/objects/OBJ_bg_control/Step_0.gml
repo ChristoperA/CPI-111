@@ -2,7 +2,7 @@ cam = view_camera[0]
 cam_w = camera_get_view_width(cam)
 cam_h = camera_get_view_height(cam)
 cam_x = camera_get_view_x(cam)
-cam_y = camera_get_view_y(cam)
+cam_y = 200
 
 if (instance_exists(OBJ_player)) {
     player_x = OBJ_player.x

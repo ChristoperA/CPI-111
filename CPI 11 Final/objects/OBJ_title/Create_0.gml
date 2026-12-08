@@ -15,3 +15,9 @@ quit_top = 460;
 // Apply starting volume
 audio_master_gain(volume_level);
 audio_play_sound(snd_title, 10, true)
+
+font_enable_effects(fn_Popup_large, true, {
+    outlineEnable: true,
+    outlineDistance: 2,
+    outlineColour: c_black
+});
