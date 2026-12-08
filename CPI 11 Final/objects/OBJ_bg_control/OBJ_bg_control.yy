@@ -32,7 +32,7 @@
     {"$GMObjectProperty":"v2","%Name":"layer_2_speed","filters":[],"listItems":[],"multiselect":false,"name":"layer_2_speed","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":".5","varType":0,},
     {"$GMObjectProperty":"v2","%Name":"layer_3_speed","filters":[],"listItems":[],"multiselect":false,"name":"layer_3_speed","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":".7","varType":0,},
     {"$GMObjectProperty":"v2","%Name":"layer_4_speed","filters":[],"listItems":[],"multiselect":false,"name":"layer_4_speed","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"1.1","varType":0,},
-    {"$GMObjectProperty":"v2","%Name":"layer_5_speed","filters":[],"listItems":[],"multiselect":false,"name":"layer_5_speed","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"0","varType":0,},
+    {"$GMObjectProperty":"v2","%Name":"layer_5_speed","filters":[],"listItems":[],"multiselect":false,"name":"layer_5_speed","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"1.3","varType":0,},
     {"$GMObjectProperty":"v2","%Name":"old_x","filters":[],"listItems":[],"multiselect":false,"name":"old_x","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"0.0","varType":0,},
   ],
   "resourceType":"GMObject",

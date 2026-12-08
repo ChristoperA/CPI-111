@@ -2,9 +2,9 @@ var gui_w = display_get_gui_width();
 var gui_h = display_get_gui_height();
 
 var board_x = gui_w * 0.5 - 11;
-var board_y = gui_h - 128;
+var board_y = gui_h - 60;
 var target_x = board_x - 128;
-var target_y = board_y;
+var target_y = board_y - 23;
 
 draw_sprite(SPR_rhythmbar, 0, board_x, board_y);
 draw_sprite(SPR_clicknow, 0, target_x, target_y);
