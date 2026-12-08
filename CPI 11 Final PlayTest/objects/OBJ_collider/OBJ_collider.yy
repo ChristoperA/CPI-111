@@ -6,8 +6,8 @@
   "name":"OBJ_collider",
   "overriddenProperties":[],
   "parent":{
-    "name":"Boss_Sprites",
-    "path":"folders/Boss Stuff/Boss_Sprites.yy",
+    "name":"Boss",
+    "path":"folders/Boss Stuff/Boss.yy",
   },
   "parentObjectId":null,
   "persistent":false,
