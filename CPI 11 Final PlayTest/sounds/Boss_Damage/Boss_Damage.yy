@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"Boss_Damage",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":0.8532653,
+  "exportDir":"",
+  "name":"Boss_Damage",
+  "parent":{
+    "name":"Boss SFX",
+    "path":"folders/Sounds/Boss SFX.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"Boss_Damage.wav",
+  "volume":1.0,
+}
